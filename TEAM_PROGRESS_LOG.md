@@ -1,7 +1,7 @@
 # CS 732 Team Progress Log & Contribution Statement
 
 **Project Title:** AI Escape Room: The Three Secrets  
-**Team:** Enas Balkhair, Israa Almehmadi, Rehab Almotiry  
+**Team:** Enas Balkhair, Esraa Almehmadi, Rehab Almotiry  
 **Engine & XR Target:** Unity 6.3 (`6000.3.26f1`), Built-in Render Pipeline, OpenXR, XR Interaction Toolkit `3.3.2`
 
 ## Dated Development Log
