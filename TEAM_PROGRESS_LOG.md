@@ -1,0 +1,13 @@
+# CS 732 Team Progress Log & Contribution Statement
+
+**Project Title:** AI Escape Room: The Three Secrets  
+**Engine & XR Target:** Unity 6.3 (`6000.3.26f1`), Built-in Render Pipeline, OpenXR, XR Interaction Toolkit `3.3.2`
+
+## Dated Development Log
+- **Milestone 1 — Proposal & Environment Baseline (Member 1):** Designed 10 m x 10 m room layout, lighting, `FirstPersonController`, `DesktopRayInteractor`, `DesktopGrab`, `DoorInteraction`, `EscapeRoomProgress`, `PuzzleCompletionTrigger`, and initial `ChatPanel` / `RoomGuideClient` layout.
+- **Milestone 2 — Sequential Puzzles, Physical Clues & Scoring (Member 2):** Built `Puzzle1HiddenCode` (`472` + hinged Clue Box + Clue Card), `Puzzle2ColorSequence` (`Blue -> Red -> Green -> Yellow`), `Puzzle3LogicTerminal` (`[C] 42`), 3 grabbable/rotatable clue objects (`ClueObjectInteractable`), dual Desktop/VR buttons (`PuzzleInteractableButton`), above-door 3-lock bulbs, `EscapeRoomScoreManager`, runtime HUD + Victory/Restart panels, and Edit-Mode `Member2SceneAutoBuilder`.
+- **Milestone 3 — AI Hint Assistant, OpenXR VR Fix & Final Integration (Member 3 + Joint):**
+  - Replaced unattached chat UI with `EscapeRoomAIHintAssistant.cs` (grounded live progress prompt, local Ollama `llama3.2:1b` at `http://localhost:11434/api/generate` with zero hardcoded keys and 4s timeout, deterministic step-aware offline fallback for all 3 stations + Quest APK, empty-input protection before `-25` deduction, and strict out-of-context refusal guard).
+  - Built front-right wall World-Space `VR_AI_Kiosk_Root` (4 VR Quick-Ask buttons) and 3D `DoorOpenButton` beside the exit door so headset users play hands-free without a keyboard.
+  - Resolved dual-camera fight and VR UI blocking via `VRHeadsetDualModeController.cs` (`AutoDetectXR` + `[F8]`), upgraded `EventSystem` to `XRUIInputModule`, removed duplicate `TrackedDeviceGraphicRaycaster` on `VR_Canvas`, configured Android `OpenXRLoader` alongside Standalone, and fixed narrow-aspect HUD banner overlap.
+  - Executed static YAML/GUID/spatial checks (`305` GUIDs, `185` scene refs, `0` errors) and `19/19` automated Mono simulation test cases (`TC-01..12`, `AI-TC-01..05`, `VR-TC-01..02`).
