@@ -19,4 +19,5 @@ Esraa Almehmadi: I built the three puzzles, the scoring system, and the AI Hint 
 
 Rehab Almotiry: I reviewed the full project, made the final edits, and set up and managed the team GitHub repository.
 
+Enas Balkhair: I designed the escape room environment, lighting, player movement, and the exit door.
 
