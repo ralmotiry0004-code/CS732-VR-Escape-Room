@@ -15,6 +15,6 @@
 - **Milestone 4 — Final Review, Final Edits & GitHub Publication (Rehab Almotiry):** Reviewed the full experience end to end, applied final edits, set up the team GitHub repository (structure, `.gitignore`, README with team roles), invited collaborators, and prepared final documentation.
 
 ## Contribution Statements
-Esraa Almehmadi: I built the three puzzles, the scoring system, and the AI Hint Assistant with VR integration.
+Esraa Almehmadi: I built the three puzzles, the scoring system, and the AI Hint Assistant with VR integration..
 
 
