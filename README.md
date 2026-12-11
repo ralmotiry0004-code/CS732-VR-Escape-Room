@@ -8,11 +8,11 @@ A Virtual Reality and Desktop escape-room prototype built in **Unity 6.3 (`6000.
 | Member | Role |
 |---|---|
 | Enas Balkhair | Room environment, navigation, door & progress |
-| Israa Almehmadi | Three puzzles, scoring, AI Hint Assistant & VR integration |
+| Esraa Almehmadi | Three puzzles, scoring, AI Hint Assistant & VR integration |
 | Rehab Almotiry | Final review, final edits, GitHub repository & documentation |
 
 - **Enas Balkhair (Environment, Navigation, Door & Progress):** Room architecture, lighting, `FirstPersonController`, `DesktopRayInteractor`, `DesktopGrab`, `DoorInteraction`, `EscapeRoomProgress`, `PuzzleCompletionTrigger`, `RoomGuideClient` baseline.
-- **Israa Almehmadi (Puzzles, Scoring, AI Hint Assistant & VR Integration):** Sequential finite-state puzzles (`Puzzle1HiddenCode`, `Puzzle2ColorSequence`, `Puzzle3LogicTerminal`), rotatable grabbable clue props (`ClueObjectInteractable`), dual-input 3D buttons (`PuzzleInteractableButton`), above-door lock bulbs, runtime HUD, score/mistake/hint accounting (`EscapeRoomScoreManager`), Edit-Mode scene auto-builder (`Member2SceneAutoBuilder`), grounded non-spoiler `EscapeRoomAIHintAssistant` with offline fallback, World-Space `VR_AI_Kiosk` with 4 hands-free Quick-Ask buttons, off-topic refusal guard, `VRHeadsetDualModeController`, `XRUIInputModule` upgrade, Android OpenXR loader wiring, and AI testing.
+- **Esraa Almehmadi (Puzzles, Scoring, AI Hint Assistant & VR Integration):** Sequential finite-state puzzles (`Puzzle1HiddenCode`, `Puzzle2ColorSequence`, `Puzzle3LogicTerminal`), rotatable grabbable clue props (`ClueObjectInteractable`), dual-input 3D buttons (`PuzzleInteractableButton`), above-door lock bulbs, runtime HUD, score/mistake/hint accounting (`EscapeRoomScoreManager`), Edit-Mode scene auto-builder (`Member2SceneAutoBuilder`), grounded non-spoiler `EscapeRoomAIHintAssistant` with offline fallback, World-Space `VR_AI_Kiosk` with 4 hands-free Quick-Ask buttons, off-topic refusal guard, `VRHeadsetDualModeController`, `XRUIInputModule` upgrade, Android OpenXR loader wiring, and AI testing.
 - **Rehab Almotiry (Final Review, Final Edits, GitHub & Documentation):** End-to-end review of the experience, final edits and fixes, GitHub repository setup and management (structure, `.gitignore`, README, collaborators), team progress log, and final documentation.
 
 ---
