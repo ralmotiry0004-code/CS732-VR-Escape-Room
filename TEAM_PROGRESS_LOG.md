@@ -23,5 +23,3 @@ Rehab Almotiry: I reviewed the full project, made the final edits, and set up an
 
 Enas Balkhair: I designed the escape room environment, lighting, player movement, and the exit door.
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2c0470d2-8bc3-4f68-9e3d-bc25b41850ef" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f3d58d8f-4739-4827-90df-90cadaf9d6f0" />
