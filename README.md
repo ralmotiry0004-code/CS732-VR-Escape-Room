@@ -2,6 +2,9 @@
 
 A Virtual Reality and Desktop escape-room prototype built in **Unity 6.3 (`6000.3.26f1`)** with **OpenXR**, **XR Interaction Toolkit (`3.3.2`)**, and a context-aware local **AI Hint Assistant** (`Ollama llama3.2:1b` + deterministic progress-aware offline fallback).
 
+## Demo Video
+[Watch the demo video (3 minutes)](https://drive.google.com/file/d/1RPxUyCNN-xwuqvBpfF4BXkmscosifqUB/view?usp=sharing)
+
 ---
 
 ## 1. Team Contributions
