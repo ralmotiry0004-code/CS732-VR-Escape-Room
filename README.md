@@ -5,6 +5,15 @@ A Virtual Reality and Desktop escape-room prototype built in **Unity 6.3 (`6000.
 ## Demo Video
 [Watch the demo video (3 minutes)](https://drive.google.com/file/d/1RPxUyCNN-xwuqvBpfF4BXkmscosifqUB/view?usp=sharing)
 
+## Screenshots
+
+
+<img width="1920" height="835" alt="screenshot-room" src="https://github.com/user-attachments/assets/5865a150-a1dd-4bee-8062-838b6859f429" />
+
+<img width="1920" height="835" alt="screenshot-escape-completed" src="https://github.com/user-attachments/assets/7e79bc4e-d7ca-498f-9009-74f54ecf2980" />
+
+
+
 ---
 
 ## 1. Team Contributions
